@@ -1,0 +1,6 @@
+@EFCore.Interceptors.WebApi_HostAddress = http://localhost:5199
+
+GET {{EFCore.Interceptors.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
